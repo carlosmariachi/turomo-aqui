@@ -192,5 +192,14 @@
     "geohash": "d7q31e9jkwxh",
     "tipo": "liquor",
     "referencia": "Licor Lab 1623 - Tienda de bebidas alcohólicas"
-  }
+},
+{
+  "nombre": "Cristian Licores",
+  "zona": "Av. Albert Thomas, Santo Domingo Este",
+  "lat": 18.4984762,
+  "lng": -69.8920976,
+  "horario": "Abierto - Cierra 12:00 a.m.",
+  "telefono": "809-000-0000",
+  "tipo": "liquor"
+}
 ]
