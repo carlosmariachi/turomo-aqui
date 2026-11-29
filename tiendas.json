@@ -201,5 +201,14 @@
   "horario": "Abierto - Cierra 12:00 a.m.",
   "telefono": "809-000-0000",
   "tipo": "liquor"
+},
+{
+  "nombre": "NOMBRE DE LA TIENDA",
+  "zona": "Carr. Mella, Alma Rosa, Santo Domingo Este",
+  "lat": 18.4994297,
+  "lng": -69.8602829,
+  "horario": "Abierto - Cierra 12:00 a.m.",
+  "telefono": "809-000-0000",
+  "tipo": "liquor"
 }
 ]
