@@ -237,6 +237,14 @@
   "horario": "Abierto · Cierra a las 12:05 a.m. | Abre 8:00 a.m.",
   "telefono": "809-000-0000",
   "tipo": "liquor"
+},
+{
+  "nombre": "Licores Emiro",
+  "lat": 18.4512724,
+  "lng": -69.9532201,
+  "direccion": "C. Marginal 1ra esq. Av. Romulo Betancourt",
+  "cierra": "11:00 PM",
+  "categoria": "licor"
 }
 ]
 
