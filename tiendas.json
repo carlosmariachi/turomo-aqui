@@ -219,5 +219,24 @@
   "horario": "ABIERTO - Cierra 12:05 a.m. | Abre 8:00 a.m.",
   "telefono": "",
   "tipo": "liquor"
+},
+{
+  "nombre": "El Palacio del Liquor",
+  "zona": "Calle Juan M. Castillo R., Los Alcarrizos, Santo Domingo",
+  "lat": 18.5100251,
+  "lng": -69.8712213,
+  "horario": "Abierto · Cierra a las 12:05 a.m. | Abre 8:00 a.m.",
+  "telefono": "809-000-0000",
+  "tipo": "liquor"
+},
+{
+  "nombre": "Medio Litro Tienda de Bebidas, SRL",
+  "zona": "C. Manolo Betance esq. C. San Juan, Los Alcarrizos, Santo Domingo",
+  "lat": 18.4869293,
+  "lng": -69.7876561,
+  "horario": "Abierto · Cierra a las 12:05 a.m. | Abre 8:00 a.m.",
+  "telefono": "809-000-0000",
+  "tipo": "liquor"
 }
 ]
+
