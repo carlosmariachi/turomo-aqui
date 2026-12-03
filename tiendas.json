@@ -245,6 +245,16 @@
   "direccion": "C. Marginal 1ra esq. Av. Romulo Betancourt",
   "cierra": "11:00 PM",
   "categoria": "licor"
+},
+{
+    "nombre": "JP 911 LIQUOR STORE",
+    "zona": "Av. 27 de Febrero, C. Jose Tapia Brea, Santo Domingo",
+    "lat": 18.459034,
+    "lng": -69.9444221,
+    "horario": "ABIERTO - Cierra 11:00 p.m.",
+    "telefono": "809-555-0100",
+    "tipo": "liquor"
 }
 ]
+
 
