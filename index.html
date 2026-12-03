@@ -39,7 +39,7 @@ header img{width:80px;height:80px;border-radius:50%;object-fit:cover;margin-top:
 <p id="cercaTexto">Buscando tu ubicación...</p>
 <p class="abierto" id="horarioTexto">🟢 Buscando horario...</p>
 <a id="comoLlegar" href="#" target="_blank">📍 CÓMO LLEGAR</a>
-<button class="btn-ubicacion" onclick="pedirUbicacion()">📍 USAR MI UBICACIÓN</button>
+<button class="btn-ubicacion" onclick="actualizarUbicacion()">🔄 ACTUALIZAR</button>
 </div>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -107,7 +107,7 @@ function mostrarCercana(lat,lng){
   if(miUbicacion){ map.removeLayer(miUbicacion); }
   miUbicacion = L.marker([lat,lng], {icon: iconoBorracho}).addTo(map);
 }
-function pedirUbicacion(){
+function actualizarUbicacion(){
   document.getElementById('cercaTexto').innerText = 'Buscando tu ubicación...';
   if(navigator.geolocation){
     navigator.geolocation.getCurrentPosition(
@@ -128,7 +128,7 @@ fetch('tiendas.json').then(r=>r.json()).then(datos=>{
     m.on('click', function(){ seleccionarTienda(i); });
     marcadores.push(m);
   });
-  pedirUbicacion();
+  actualizarUbicacion();
 }).catch(()=>{
   document.getElementById('cercaTexto').innerText = 'No se pudieron cargar las tiendas';
 });
