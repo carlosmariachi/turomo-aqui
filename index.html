@@ -108,16 +108,7 @@ function mostrarCercana(lat,lng){
   miUbicacion = L.marker([lat,lng], {icon: iconoBorracho}).addTo(map);
 }
 function actualizarUbicacion(){
-  document.getElementById('cercaTexto').innerText = 'Buscando tu ubicación...';
-  if(navigator.geolocation){
-    navigator.geolocation.getCurrentPosition(
-      p=>mostrarCercana(p.coords.latitude, p.coords.longitude),
-      ()=>mostrarCercana(18.49,-69.86),
-      {timeout:5000, maximumAge:60000}
-    );
-  } else {
-    mostrarCercana(18.49,-69.86);
-  }
+  location.reload();
 }
 fetch('tiendas.json').then(r=>r.json()).then(datos=>{
   let lista = Array.isArray(datos) ? datos : (datos.tiendas || datos.data || []);
@@ -128,7 +119,11 @@ fetch('tiendas.json').then(r=>r.json()).then(datos=>{
     m.on('click', function(){ seleccionarTienda(i); });
     marcadores.push(m);
   });
-  actualizarUbicacion();
+  navigator.geolocation.getCurrentPosition(
+    p=>mostrarCercana(p.coords.latitude, p.coords.longitude),
+    ()=>mostrarCercana(18.49,-69.86),
+    {timeout:5000, maximumAge:60000}
+  );
 }).catch(()=>{
   document.getElementById('cercaTexto').innerText = 'No se pudieron cargar las tiendas';
 });
